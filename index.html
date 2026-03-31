@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Tic Tac Toe</h2>
+
+<div class="board">
+    <div class="row">
+        <div class="box" onclick="clickBox(0)"></div>
+        <div class="box" onclick="clickBox(1)"></div>
+        <div class="box" onclick="clickBox(2)"></div>
+    </div>
+
+    <div class="row">
+        <div class="box" onclick="clickBox(3)"></div>
+        <div class="box" onclick="clickBox(4)"></div>
+        <div class="box" onclick="clickBox(5)"></div>
+    </div>
+
+    <div class="row">
+        <div class="box" onclick="clickBox(6)"></div>
+        <div class="box" onclick="clickBox(7)"></div>
+        <div class="box" onclick="clickBox(8)"></div>
+    </div>
+</div>
+
+<div id="msg">Turn: X</div>
+
+<button onclick="resetGame()">Reset</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
